@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "rewrites": [
+    { "source": "/api/(.*)", "destination": "/api" },
+    { "source": "/", "destination": "/api" },
+    { "source": "/about", "destination": "/api" },
+    { "source": "/login", "destination": "/api" },
+    { "source": "/admin", "destination": "/api" }
+  ]
+}
